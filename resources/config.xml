@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <comment>这是中文注释，不会乱码</comment>
+    <entry key="pathA">D:\Android\MyApplication\app\lib</entry><!--源.jar/.arr文件路径-->
+    <entry key="pathC">D:\Android\MyApplication\app\build\outputs\apk\debug</entry><!--源APK文件路径-->
+
+    <entry key="pathB">D:\HP\zm\svnData\十期发散沉淀\SDK包\Android SDK\bihe0832</entry><!--pathA目标路径-->
+    <entry key="pathD">D:\HP\zm\svnData\十期发散沉淀\SDK包\APK\bihe0832</entry><!--pathC目标路径-->
+</properties>
